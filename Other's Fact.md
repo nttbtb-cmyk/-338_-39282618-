@@ -1,0 +1,66 @@
+- **Important**
+	- That (+4, +8, +16, +32, +64, +128) series is often seen in IQ
+	- Egg boils and dry clothes or wash clothes takes **same amount** of recruiting time, in those case **maximum time** is needed.
+	- In walking the minimum time will be **maximum time of individual** if multiple people are walking. 
+- **Facts** 
+	- new 🆕 
+	- Babur founded the Mughal Empire in the Indian subcontinent in 1526.
+	- The number of **64** has **7 factors**.
+	-  Serpents (snakes) shed their skin **multiple times** a year.
+	- The average person has only **one** birthday.
+	- The horses can drink from **opposite sides** of the same tub, with one facing north and the other facing south. Same for this situation: Two people stand at opposite sides of a water tap. One faces north and the other faces south.
+	- Ten birds are sitting on a fence. A hunter fires a shot, and two birds fall. Then there won't be **no bird** sitting on the fence.
+	- Five oranges are in a basket. **You pick up x oranges**. So you are holding **x** oranges. if you pick three then you have three not two apples.
+	- An electric train **can't produce** any smoke. It is the same for a single-story building; it **doesn't need** any kind of stairs.
+	- If someone gathers many pieces of straw into one place, it becomes **just one** pile of straw. It is the same for a cup of water—if someone pours many cups of water into a single cup, there will still be **only one** cup of water.
+	- The United States has a President, not a Prime Minister.
+	- Example is better than law. FALSE as a proverb-recognition question; the commonly cited saying is 'Example is better than precept.
+	- Frogs jump using their powerful hind legs; they do not have wings.
+	- Man can run faster than a horse. FALSE in the usual comparison of running speed; horses generally run much faster than humans.
+	- Light travels faster than sound.
+	- tribal communities live in diverse geographical settings, including hills, forests, and plains.
+	- Istanbul and Constantinople are the same city.
+	- The Sundarbans is the world's largest mangrove forest.
+	- Sea water is salty because of minerals from rocks.
+	- Wheat is a major dietary source of carbohydrates.
+	- The International Labour Organization (ILO) is headquartered in Geneva, Switzerland.
+	- Hamidur Rahman was the designer of Bangladesh's Central Shaheed Minar.
+	- NATO was established in 1949.
+	- Poking the fire makes it brighter because it lets in more air. 
+	- A composer creates a symphony.
+	- you see lightning before you hear thunder.
+	- Water is densest at 4 degrees Celsius.
+- **General Knowledge**
+	- The headquarters of the International Monetary Fund (IMF) is located in: **Washington D.C.**
+	- Marie Curie won the Nobel Prize **twice** — in **Physics (1903)** and **Chemistry (1911)**.
+	- There are 10 decigrams in a gram, and 1000 grams in a kilogram.
+	- A century begins with the year '01. For example, the 21st century began on January 1, 2001.
+	- The popular tourist city of Cancún is located in Mexico 
+- **Invention** 
+	- Alexander Fleming discovered **penicillin**
+	- Alfred Nobel invented **dynamite**
+	- John Logie Baird invented **television**.
+	- Waterman - He was an inventor of **fountain pen**
+- **Clock**
+	- Quarter to three = `2:45`
+	- Quarter past three = `3:15`
+	- Bangladesh is 6 hours ahead of GMT. To find the time in England, you need to subtract 6 hours from the time in Bangladesh.
+	- How many times in a day do the minute hand and hour hand form a right angle? - `44`
+	
+- **Puzzle**
+	- A boy is brought to a hospital after an accident. His father died in the accident. The doctor on duty says, 'I cannot treat him because he is my son.' Who is the doctor? 
+		-  **Mother**
+	- I have two sides called heads and tails, but I have no body or feet.
+		- I am **Coin**.
+	- A farmer has 25 chickens. All but four died. How many chickens are still alive?
+		- All but four died means that four chickens survive. **4**
+	-   A shopkeeper has a dozen envelopes. Each envelope costs two taka. How many envelopes are there?
+		- **12**
+	- Which weighs more: 500 grams of rice or 500 grams of sugar?
+		- **both are same**
+	- Find the number just before 15. Then find the number just after that number. What is the final number?
+		- **15**
+	- You are holding a cup with a handle. Is the handle attached to the inside or the outside of the cup?
+		- **outside** of the cup
+	- Some months have 30 days and others have 31. How many months have at least 28 days?
+		- all months, **12**
